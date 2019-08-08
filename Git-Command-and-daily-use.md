@@ -89,5 +89,7 @@ Your pull request will be first reviewed:
 This experience also allows the peer reviewer to place a comment on any line within the update. This will be communicated back to the editor of origin. This review experience really allows for everyone on the team to be actively involved in each update.
 
 Once the reviewer has approved the editors updates, the pull request gets approved for merge and is merged into the original server-side repository Once the branch is merged, delete the obsolete branch from your local repository:
+
 git checkout master
+
 git branch -d feature_branch_name
