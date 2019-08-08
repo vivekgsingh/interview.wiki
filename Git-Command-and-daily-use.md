@@ -56,3 +56,38 @@ git push origin feature_branch_name
 **Notes:**
 execute git branch to find out the local branches (the branch marked with an * is the checked out branch).
 execute git branch -r to find out the remote branches.
+
+
+**Edit your code**
+Make some changes
+
+Make sure you are in your branch before you commit something
+
+git branch
+The branch marked with an * is the checked out branch. If you are not in your branch, move to it
+
+git checkout <name_of_your_new_branch>
+Commit the changes you made:
+
+git add -A    # equivalent to git add --all
+git commit -m "a commit message in the present tense"
+Push the branch to your remote repository
+
+git push origin feature_branch_name
+
+
+**Open a pull request**
+
+One of the key points of the feature branch workflow is that the developer who wrote the code does not merge the code with master until there has been a peer review.
+
+check that your branch is up-to-date with the official branch
+git pull upstream master
+Push the branch to the developer's own server-side copy
+git push origin feature_branch_name
+Open a pull request on github (go to your branch, click on "New pull request").
+Your pull request will be first reviewed:
+This experience also allows the peer reviewer to place a comment on any line within the update. This will be communicated back to the editor of origin. This review experience really allows for everyone on the team to be actively involved in each update.
+
+Once the reviewer has approved the editors updates, the pull request gets approved for merge and is merged into the original server-side repository Once the branch is merged, delete the obsolete branch from your local repository:
+git checkout master
+git branch -d feature_branch_name
